@@ -14,7 +14,7 @@
 
 ![image](https://user-images.githubusercontent.com/21986859/54154212-bf8aec00-4417-11e9-85e9-fc0e7721fbbb.png)
 
-After downloading the Python installer, run it and follow the instructions to install Python. **It's highly recommended to check the box for "Add Python X.X to PATH"**, as it makes using Python in command line much easier. The rest of the tutorial will assume that you have this box checked during installation. [^1]
+After downloading the Python installer, run it and follow the instructions to install Python. **It's highly recommended to check the box for "Add Python X.X to PATH"**, as it makes using Python in command line much easier. The rest of the tutorial will assume that you have this box checked during installation. [[1]]
 
 ![image](https://user-images.githubusercontent.com/21986859/54154736-fc0b1780-4418-11e9-99f8-834bbc15a86f.png)
 
@@ -85,7 +85,7 @@ In such cases, it's recommended to just press `Enter` and `Video2X` will choose 
 
 ![image](https://user-images.githubusercontent.com/21986859/54157641-1e079880-441f-11e9-8056-2c3028f88312.png)
 
-After that, you can just sit back and wait for the magic spell to finish. Depending on the length, the desired size of your video and your hardware's capability, **it might take a really long time (hours even days) to complete**. You'll be able to see a progress bar located at the bottom of your screen as it's running, which tells you the progress and the estimate time of finishing. If you want to abort the script at any time, press `Ctrl+C`. [^2]
+After that, you can just sit back and wait for the magic spell to finish. Depending on the length, the desired size of your video and your hardware's capability, **it might take a really long time (hours even days) to complete**. You'll be able to see a progress bar located at the bottom of your screen as it's running, which tells you the progress and the estimate time of finishing. If you want to abort the script at any time, press `Ctrl+C`. [[2]]
 
 ![image](https://user-images.githubusercontent.com/21986859/54158055-0e3c8400-4420-11e9-92d5-a6c0b57db8df.png)
 
@@ -93,6 +93,11 @@ When the script finishes, you'll find the output video at your specified locatio
 
 ![image](https://user-images.githubusercontent.com/21986859/54158782-b4d55480-4421-11e9-9bb7-7a6e4d22edb4.png)
 
-[^1]: To explain why this needs to be checked, if you don't add Python binary location into to PATH, you'll have to type the full path to the Python interpreter like: `C:\Users\K4YT3X\AppData\Local\Programs\Python\Python37\python.exe`. However, if you add the Python interpreter path into the PATH environment variable, you'll only have to execute `python`.
+## Footnotes
 
-[^2]: The program will attempt to shutdown gracefully, and if it gets stuck, you can also try closing the window directly. Closing the window will force the script to terminate, but it might fail to delete some temporary files, despite the fact that they should be deleted successfully most of the time. You can delete the files manually. They're located at `%TEMP%\video2x` (just type this into file explorer and hit `Enter`).
+[[1]]: To explain why this needs to be checked, if you don't add Python binary location into to PATH, you'll have to type the full path to the Python interpreter like: `C:\Users\K4YT3X\AppData\Local\Programs\Python\Python37\python.exe`. However, if you add the Python interpreter path into the PATH environment variable, you'll only have to execute `python`.
+
+[[2]]: The program will attempt to shutdown gracefully, and if it gets stuck, you can also try closing the window directly. Closing the window will force the script to terminate, but it might fail to delete some temporary files, despite the fact that they should be deleted successfully most of the time. You can delete the files manually. They're located at `%TEMP%\video2x` (just type this into file explorer and hit `Enter`).
+
+[1]: (#footnotes)
+[2]: (#footnotes)
