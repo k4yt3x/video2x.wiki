@@ -99,5 +99,5 @@ When the script finishes, you'll find the output video at your specified locatio
 
 [[2]]: The program will attempt to shutdown gracefully, and if it gets stuck, you can also try closing the window directly. Closing the window will force the script to terminate, but it might fail to delete some temporary files, despite the fact that they should be deleted successfully most of the time. You can delete the files manually. They're located at `%TEMP%\video2x` (just type this into file explorer and hit `Enter`).
 
-[1]: (#footnotes)
-[2]: (#footnotes)
+[1]: https://github.com/K4YT3X/video2x/wiki/Step-By-Step-Tutorial#footnotes
+[2]: https://github.com/K4YT3X/video2x/wiki/Step-By-Step-Tutorial#footnotes
