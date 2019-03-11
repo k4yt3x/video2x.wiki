@@ -65,7 +65,7 @@ If everything finishes successfully, you should see the script saying "Script fi
 
 ## Running Video2X for the First Time
 
-Before running the script, make sure that you're in the `bin` folder of `Video2X` as mentioned above in the ["Setting Video2X Up"](setting-video2x-up) section.
+Before running the script, make sure that you're in the `bin` folder of `Video2X` as mentioned above in the ["Setting Video2X Up"](#setting-video2x-up) section.
 
 To run the script, you'll first need to construct a command. You can follow the following recipe to create create a command easily.
 
