@@ -63,7 +63,13 @@ If everything finishes successfully, you should see the script saying "Script fi
 
 ![image](https://user-images.githubusercontent.com/21986859/54156646-0f1fe680-441d-11e9-8a8f-9cb1fc4be4d0.png)
 
-## Running Video2X for the First Time
+### Command Line Paths Short Introduction
+
+If you're unfamiliar with folders (directories) in command lines, then here's a short section that might help you to get started.
+
+For example, if you downloaded the sample input video to `C:\Users\[YourUsername]\Downloads`, then the full path of your input video will be `C:\Users\[YourUsername]\Downloads\sample_input.mp4`, vice versa. The output path is also relative. If you want to export the output video to the current directory, just specify the output video name such as `output.mp4`. However, if you want to put the output video in a different directory, you should use relative or absolute path, such as `C:\Users\[YourUsername]\Desktop\output.mp4`.
+
+### Running Video2X for the First Time
 
 Before running the script, make sure that you're in the `bin` folder of `Video2X` as mentioned above in the ["Setting Video2X Up"](#setting-video2x-up) section.
 
@@ -93,7 +99,7 @@ When the script finishes, you'll find the output video at your specified locatio
 
 ![image](https://user-images.githubusercontent.com/21986859/54158782-b4d55480-4421-11e9-9bb7-7a6e4d22edb4.png)
 
-## Footnotes
+### Footnotes
 
 [[1]]: To explain why this needs to be checked, if you don't add Python binary location into to PATH, you'll have to type the full path to the Python interpreter like: `C:\Users\K4YT3X\AppData\Local\Programs\Python\Python37\python.exe`. However, if you add the Python interpreter path into the PATH environment variable, you'll only have to execute `python`.
 
