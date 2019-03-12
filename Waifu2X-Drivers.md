@@ -1,0 +1,51 @@
+## Waifu2X Drivers
+
+Currently, `Video2X` supports two `waifu2x` drivers: `waifu2x-caffe` and `waifu2x-converter-cpp`. This page will cover the differences between the two drivers and how to configure `Video2X` to use the two different drivers.
+
+## `waifu2x-caffe`
+
+The `waifu2x-caffe` driver is a high-level Python wrapper around [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe). This driver is a `waifu2x` implementation based on **Nvidia CUDA** and **Nvidia CUDNN**. Therefore, it can only be used on computers with Nvidia GPUs. It has a convenient GUI user interface for enlarging images, but `Video2X` only uses its CUI, `waifu2x-caffe-cui.exe`.
+
+### Automatic Downloading and Configuration
+
+`Video2X` is capable of downloading and configuring `waifu2x-caffe` automatically using the `video2x_setup.py` setup script. You can simply execute the script, and it will download, decompress, and write the configuration file for you:
+
+```bash
+$ python video2x_setup.py
+```
+
+### Manual Downloading and Configuration
+
+1. Go to [the release page of `waifu2x-caffe`](https://github.com/lltcggie/waifu2x-caffe/releases), and download the zip file of the latest release (usually named `waifu2x-caffe.zip`).
+2. Decompress the zip file and place the decompressed files in any desired location.
+3. In the `video2x.json` configuration file, modify the `waifu2x_caffe/waifu2x_caffe_path` key's value to the **`waifu2x-caffe-cui.exe` binary file**'s path:
+
+```json
+"waifu2x_caffe": {
+  ...
+  "waifu2x_caffe_path":  "C:\\Users\\K4YT3X\\AppData\\Local\\video2x\\waifu2x-caffe\\waifu2-caffe-cui.exe",
+  ...
+},
+```
+
+## `waifu2x-converter-cpp`
+
+The most important difference between `waifu2x-converter-cpp` and `waifu2x-caffe` is that it **supports the AMD platform**, due to it's support for OpenCL and OpenCV. It also comes with native support for multi-threading, thus eliminating the need for a multi-threading implementation on the wrapper.
+
+### Automatic Downloading and Configuration
+
+`Video2X` cannot download and configure `waifu2x-converter-cpp` yet at this moment. This is due to the release packaging format of `waifu2x-converter-cpp`. When decompressing the file `conv.exe` in the 7z package, `PyLZMA` throws an `ValueError`.
+
+### Manual Downloading and Configuration
+
+1. Go to the [release page of `waifu2x-converter-cpp`](https://github.com/DeadSix27/waifu2x-converter-cpp/releases), and download the latest release package. The name of the file you should download looks something like `waifu2x-DeadSix27-vc15-cv401-win64_v523.7z`.
+1. Decompress the 7z compressed file, and store it to any desired place. You might need to download [`7zip`](https://www.7-zip.org/) for decompression.
+1. Change the `waifu2x_converter/waifu2x_converter_path` key's value to the **parent folder of that contains the `waifu2x-converter-cpp.exe` file**:
+
+```json
+"waifu2x_converter": {
+  ...
+  "waifu2x_converter_path": "C:\\Users\\K4YT3X\\AppData\\Local\\video2x\\waifu2x-converter-cpp",
+  ...
+}
+```
