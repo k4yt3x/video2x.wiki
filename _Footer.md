@@ -1,0 +1,1 @@
+Do not hesitate to open a new issue if you get stuck, or if the instructions are flawed or unclear! We are always happy to help.
