@@ -1,11 +1,11 @@
 - [Home](Home)
-- Quick Start
+- **Quick Start**
   - [Get started with video2x](https://github.com/K4YT3X/video2x#quick-start)
   - [Step-By-Step Tutorial](Step-By-Step-Tutorial)
-- Detailed Usages
+- **Detailed Usages**
   - [Waifu2x Drivers (Nvidia & AMD)](Waifu2X-Drivers)
-- Advanced Users
+- **Advanced Users**
   - [Advanced Configuration](Advanced-Configuration)
-- Developers
+- **Developers**
   - Project Structure
   - Configuration File Structure
