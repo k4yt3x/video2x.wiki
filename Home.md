@@ -5,7 +5,7 @@
   - [Step-By-Step Tutorial](https://github.com/K4YT3X/video2x/wiki/Step-By-Step-Tutorial)
 
 - ### Detailed Usages
-  - [Waifu2x Drivers](https://github.com/K4YT3X/video2x/wiki/Waifu2X-Drivers)
+  - [Waifu2x Drivers (Nvidia & AMD)](https://github.com/K4YT3X/video2x/wiki/Waifu2X-Drivers)
 
 - ### Advanced Users
   - Advanced Configuration
