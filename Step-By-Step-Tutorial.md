@@ -87,7 +87,7 @@ With the command constructed, we can now execute `Video2X` and let it do its mag
 
 ![image](https://user-images.githubusercontent.com/21986859/54157442-b81b1100-441e-11e9-9047-d6638690e926.png)
 
-In such cases, it's recommended to just press `Enter` and `Video2X` will choose an optimum value for whatever that's not quite appropriate for your system environment.
+In such cases, it's recommended to just press `Enter` and `Video2X` will choose an optimum value for whatever that's not quite appropriate for your system environment. Alternatively, you can also specify the `-b` or `--batch` option in the command, which will automatically select all the default values for you.
 
 ![image](https://user-images.githubusercontent.com/21986859/54157641-1e079880-441f-11e9-8056-2c3028f88312.png)
 
