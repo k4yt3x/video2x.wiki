@@ -75,7 +75,7 @@ To run the script, you'll first need to construct a command. You can follow the 
 1. Type `python video2x.py -m gpu` in the command line.
 2. Determine how big you want the output video to be. For example, if you want the video to be double the size of the original video, append `-r 2` to the end of the command. Now the command should look something like `python video2x.py -m gpu -r 2`.
 3. If you want to use `waifu2x-converter-cpp`, append `-d waifu2x_converter` to the end of the command.
-4. You can also specify the output video size by directly specifying the width and height. To do this, append `--width=[output video width]` and `--height=[output video height]` to the end of the command. The command should then look something like this if the output video will have a size of 1920x1080: `python video2x.py -m gpu -r 2 --width=1920 --height=1080`.
+4. You can also specify the output video size by directly specifying the width and height. To do this, append `--width=[output video width]` and `--height=[output video height]` to the end of the command. The command should then look something like this if the output video will have a size of 1920x1080: `python video2x.py -m gpu --width=1920 --height=1080`.
 5. Then, append `-i` to the command, type `Space`, and simply drag the video you want to enlarge into the command line window like this:
 ![image](https://user-images.githubusercontent.com/21986859/54157200-362ae800-441e-11e9-9d2a-08383fb9c38b.png)
 1. Finally, append `-o` to the command, type `Space`, and type in a path of where you want the output video to be stored, or simply drag the original video into the command line window again and change the name a little like such:
