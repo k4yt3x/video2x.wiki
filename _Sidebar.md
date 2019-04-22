@@ -4,6 +4,7 @@
   - [Step-By-Step Tutorial](Step-By-Step-Tutorial)
 - **Detailed Usages**
   - [Waifu2x Drivers (Nvidia & AMD)](Waifu2X-Drivers)
+  - [Basic Configuration (`video2x.json`)](https://github.com/K4YT3X/video2x/wiki/Basic-Configuration)
 - **Advanced Users**
   - [Advanced Configuration](Advanced-Configuration)
 - **Developers**

@@ -14,6 +14,7 @@ Welcome to the `Video2X` Wiki. Please use the navigation section to find what yo
 
 - ### Detailed Usages
   - [Waifu2x Drivers (Nvidia & AMD)](https://github.com/K4YT3X/video2x/wiki/Waifu2X-Drivers)
+  - [Basic Configuration (`video2x.json`)](https://github.com/K4YT3X/video2x/wiki/Basic-Configuration)
 
 - ### Advanced Users
   - [Advanced Configuration](https://github.com/K4YT3X/video2x/wiki/Advanced-Configuration)
