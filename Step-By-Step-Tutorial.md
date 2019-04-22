@@ -1,6 +1,4 @@
-## Step-By-Step Tutorial
-
-### Last Edit
+## Last Edit
 
 Date: `March 26, 2019`
 
@@ -11,7 +9,7 @@ Date: `March 26, 2019`
 |`waifu2x-caffe`|`1.2.0.2`|
 |`waifu2x-converter-cpp`|`5.2.4`|
 
-### Python Environment
+## Python Environment
 
 `Video2X` relies on Python 3 to run. If you don't have Python installed already, you'll need to get it from [Python Releases for Windows](https://www.python.org/downloads/windows/). Once there, go ahead and download the latest Python 3 release for Windows as shown below.
 
@@ -23,7 +21,7 @@ After downloading the Python installer, run it and follow the instructions to in
 
 ![image](https://user-images.githubusercontent.com/21986859/54154736-fc0b1780-4418-11e9-99f8-834bbc15a86f.png)
 
-### Downloading Video2X to Your Computer
+## Downloading Video2X to Your Computer
 
 There are several ways to download `Video2X` to your computer. For people who know how to use `git` and has git installed on their computer, you can use `git` to clone the `Video2X` repository:
 
@@ -39,7 +37,7 @@ If you chose to download the zip file, extract it to anywhere you would like on 
 
 ![image](https://user-images.githubusercontent.com/21986859/54155113-d9c5c980-4419-11e9-8a35-eac72275da63.png)
 
-### Setting Video2X Up
+## Setting Video2X Up
 
 Before running `Video2X`, we need to install all its dependencies first. Open up a command line window and enter the folder that contains the `Video2X` Python files. Here's how you should do it:
 
@@ -60,13 +58,13 @@ python video2x_setup.py
 
 If everything finishes successfully, you should see the script saying "Script finished successfully". Now you're ready to move on to running `Video2X` for the first time.
 
-### Command Line Paths Short Introduction
+## Command Line Paths Short Introduction
 
 If you're unfamiliar with folders (directories) in command lines, then here's a short section that might help you to get started.
 
 For example, if you downloaded the sample input video to `C:\Users\[YourUsername]\Downloads`, then the full path of your input video will be `C:\Users\[YourUsername]\Downloads\sample_input.mp4`, vice versa. The output path is also relative. If you want to export the output video to the current directory, just specify the output video name such as `output.mp4`. However, if you want to put the output video in a different directory, you should use relative or absolute path, such as `C:\Users\[YourUsername]\Desktop\output.mp4`.
 
-### Running Video2X for the First Time
+## Running Video2X for the First Time
 
 Before running the script, make sure that you're in the `bin` folder of `Video2X` as mentioned above in the ["Setting Video2X Up"](#setting-video2x-up) section.
 
@@ -97,7 +95,7 @@ When the script finishes, you'll find the output video at your specified locatio
 
 ![image](https://user-images.githubusercontent.com/21986859/54158782-b4d55480-4421-11e9-9bb7-7a6e4d22edb4.png)
 
-### Footnotes
+## Footnotes
 
 [[1]]: To explain why this needs to be checked, if you don't add Python binary location into to PATH, you'll have to type the full path to the Python interpreter like: `C:\Users\K4YT3X\AppData\Local\Programs\Python\Python37\python.exe`. However, if you add the Python interpreter path into the PATH environment variable, you'll only have to execute `python`.
 

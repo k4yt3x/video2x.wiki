@@ -1,5 +1,3 @@
-## Advanced Configuration
-
 This page will cover the basics of the Video2 configuration file.
 
 ```javascript
