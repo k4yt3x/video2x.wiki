@@ -1,5 +1,11 @@
 This page will cover the basics of the Video2 configuration file.
 
+## Paths in JSON
+
+`\` is recognized in JSON as an escape character. Therefore, in order to say `\`, you will have to use double backward slashes like `\\`. Thus, all `\`s in paths in the configuration file has to be replaced with double slashes.
+
+## Full Configuration
+
 ```javascript
 {
   // waifu2x-caffe configuration
