@@ -7,7 +7,8 @@ Currently, `Video2X` supports two `waifu2x` drivers: `waifu2x-caffe` and `waifu2
 ```shell
 python video2x_setup.py
 ```
-By default, it will download and configure both `waifu2x-caffe` and `waifu2x-converter-cpp`. If you would like the script to only download one of them, you can specify the driver like such:
+
+By default, it will download and configure all `waifu2x-caffe`, `waifu2x-converter-cpp`, `waifu2x-ncnn-vulkan` and `Anime4K`. If you would like the script to only download one of them, you can specify the driver like such:
 
 ```shell
 python video2x_setup.py -d waifu2x_caffe
@@ -56,7 +57,6 @@ The most important difference between `waifu2x-converter-cpp` and `waifu2x-caffe
 
 This build of Waifu2X uses the Vulkan API. According to WikiPedia, "compared to OpenGL and Direct3D 11, and like Direct3D 12 and Metal, Vulkan is intended to offer higher performance and more balanced CPU/GPU usage". To read more about Vulkan, click [here](https://en.wikipedia.org/wiki/Vulkan_(API)).
 
-
 ### Manual Downloading and Configuration
 
 1. Go to the [release page of `waifu2x-ncnn-vulkan`](https://github.com/nihui/waifu2x-ncnn-vulkan/releases), and download the latest release package. The name of the file you should download looks something like `waifu2x-ncnn-vulkan-20190611.zip`.
@@ -67,6 +67,26 @@ This build of Waifu2X uses the Vulkan API. According to WikiPedia, "compared to 
 "waifu2x_ncnn_vulkan": {
   ...
   "waifu2x_ncnn_vulkan_path": "C:\\Users\\K4YT3X\\AppData\\Local\\video2x\\waifu2x-ncnn-vulkan\\waifu2x.exe",
+  ...
+}
+```
+
+## `anime4k`
+
+Anime4K is unlike any of the waifu2x drivers. It is a non-machine-learning based image scaling algorithm optimized for animation styled images.
+
+### Manual Downloading and Configuration
+
+1. Download Anime4K's [cached pre-compiled JAR files](https://files.flexio.org/Resources/anime4k.zip) or compile your own JAR files from [source code](https://github.com/bloc97/Anime4K).
+1. Decompress the zip file or compile your code and place the Anime4K files in any desired places.
+1. Change the `anime4k/path` key's value to path of the JAR file.
+1. Download and install [JRE 12](https://www.oracle.com/technetwork/java/javase/downloads/java-archive-javase12-5440181.html). This specific version of JRE is required due to how the JAR file is compiled. If you compiled your own copy of Anime4K, use the appropriate version of JRE JAR file. Change the `anime4k/java_path` key's value to the path to JRE's `java.exe` file path.
+
+```json
+"anime4k": {
+  ...
+  "path": "C:\\Users\\K4YT3X\\AppData\\Local\\video2x\\anime4k\\Anime4K.jar",
+  "java_path": "C:\Program Files\Java\jdk-12.0.2\bin\java.exe",
   ...
 }
 ```

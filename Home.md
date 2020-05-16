@@ -11,6 +11,7 @@ Welcome to the `Video2X` Wiki. Please use the navigation section to find what yo
 - ### Quick Start
   - [Get started with video2x](https://github.com/K4YT3X/video2x#quick-start)
   - [Step-By-Step Tutorial](https://github.com/K4YT3X/video2x/wiki/Step-By-Step-Tutorial)
+  - [Run From Source Code](https://github.com/K4YT3X/video2x/wiki/Run-From-Source-Code)
 
 - ### Detailed Usages
   - [Drivers](https://github.com/K4YT3X/video2x/wiki/Drivers)
@@ -24,3 +25,6 @@ Welcome to the `Video2X` Wiki. Please use the navigation section to find what yo
   - Configuration File Structure
 
 - ### [Q&A](Q&A)
+
+- ### Other
+  - [History](https://github.com/k4yt3x/video2x/wiki/History)
