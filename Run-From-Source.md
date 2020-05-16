@@ -1,0 +1,46 @@
+This page will introduce how to run Video2X from source code.
+
+### Prerequisites
+
+- **GPU driver**
+The appropriate driver for your GPU (not SDK)
+- **Python 3.8**
+Download: https://www.python.org/downloads/windows/
+- **FFmpeg Windows Build**
+Download: https://ffmpeg.org/download.html
+- **One of the supported drivers**
+  - **waifu2x-caffe** (designed for Nvidia CUDA/cuDNN)
+  Download: https://github.com/lltcggie/waifu2x-caffe  releases
+  - **waifu2x-converter-cpp**
+  Download: https://github.com/DeadSix27  waifu2x-converter-cpp/releases
+  - **waifu2x-ncnn-vulkan**
+  Download: https://github.com/nihui/waifu2x-ncnn-vulkan  releases
+  - **Anime4KCPP**
+  Download: https://github.com/TianZerL/Anime4KCPP  releases
+  - **srmd-ncnn-vulkan**
+  Download: https://github.com/nihui/srmd-ncnn-vulkan  releases
+
+### Installing Dependencies
+
+First, clone the video2x repository.
+
+```shell
+git clone https://github.com/k4yt3x/video2x.git
+cd video2x/src
+```
+
+Then you may run the `video2x_setup.py` script to install and configure the dependencies automatically. This script is designed and tested on Windows 10.
+
+This script will install the newest version of `ffmpeg`, and all upscaling drivers to `%LOCALAPPDATA%\\video2x` and all required python libraries.
+
+```shell
+python video2x_setup.py
+```
+
+Alternatively, you can also install the dependencies manually. Please refer to the prerequisites section to see what's needed.
+
+Then you'll need to install python dependencies before start using video2x. Install simply by executing the following command.
+
+```shell
+pip install -r requirements.txt
+```
