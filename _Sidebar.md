@@ -12,6 +12,8 @@
 - **Developers**
   - Project Structure
   - Configuration File Structure
+- **Reference Results**
+  - [Performance Benchmarks](https://github.com/K4YT3X/video2x/wiki/Performance-Benchmarks)
 - [Q&A](Q&A)
 - Other
   - [History](https://github.com/k4yt3x/video2x/wiki/History)

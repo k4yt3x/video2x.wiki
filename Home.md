@@ -24,6 +24,9 @@ Welcome to the `Video2X` Wiki. Please use the navigation section to find what yo
   - Project Structure
   - Configuration File Structure
 
+- ### Reference Results
+  - [Performance Benchmarks](https://github.com/K4YT3X/video2x/wiki/Performance-Benchmarks)
+
 - ### [Q&A](Q&A)
 
 - ### Other
