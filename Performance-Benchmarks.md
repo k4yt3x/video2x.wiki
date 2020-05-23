@@ -14,4 +14,4 @@ Original clip size: 426x240 pixels, 19.019 seconds (456 frames)
 | --------------- | -------- | ---- | ----- | -------- | ------ | ----- | ----- | ---- |
 | 2.4.0           | Waifu2X Caffe - GPU | 2.0 | 852x480 | i9-9900k | RTX 2080ti | SSD - 970 evo | 59.12s | 9.4 it/s |
 | 2.4.0           | Waifu2X Caffe - GPU | 4.0 | 1704x960 | i9-9900k | RTX 2080ti | SSD - 970 evo | 213.63s | 2.2 it/s |
-| 2.4.0           | Waifu2X Caffe - GPU | 9.0 | 3834x2160 | i9-9900k | RTX 2080ti | SSD - 970 evo | ~2800s | 6 s/it |
+| 2.4.0           | Waifu2X Caffe - GPU | 9.0 | 3834x2160 | i9-9900k | RTX 2080ti | SSD - 970 evo | 2822.15s | 6 s/it |
