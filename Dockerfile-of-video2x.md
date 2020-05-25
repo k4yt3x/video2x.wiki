@@ -1,10 +1,26 @@
-暂时只支持Nvidia显卡，要求Docker外的nvidia驱动版本为440，和Docker内的nvidia驱动版本需保持一致
+This page covers the usage of Video2X's Docker image.
 
-Only support NVIDIA gpu for now, whose drivers version is 440, same as drivers in container.
+## Prerequisites
 
-video2x_linux.yaml 
+Only Nvidia GPUs are supported at this time. The host must have driver version 440, uniform with the driver version within Docker.
 
+## Pulling Docker Image
+
+```shell
+docker pull k4yt3x/video2x
 ```
+
+## Creating and Running Docker Container
+
+```shell
+docker run -it --gpus all -v $PWD:/host k4yt3x/video2x -c python3.py /video2x/src/video2x.py -c video2x_linux.yaml -d waifu2x_converter_cpp -i input.mp4 -o output.mp4
+```
+
+## Appendix: Video2X Configuration File for Docker
+
+Below is the configuration file used for the Docker image.
+
+```yaml
 # Name: Video2X Configuration File
 # Creator: K4YT3X
 # Date Created: October 23, 2018
@@ -166,7 +182,3 @@ video2x:
   preserve_frames: false
 
 ```
-
-
-`docker run -it --gpus all -v $PWD:/host k4yt4x/video2x -c python3.py /video2x/src/video2x.py -c video2x_linux.yaml -d `
- `waifu2x_converter_cpp -i input.mp4 -o output.mp4 `
