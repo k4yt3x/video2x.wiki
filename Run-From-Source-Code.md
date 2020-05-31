@@ -53,7 +53,7 @@ pip install -r requirements.txt
 1. Install required Python libraries.
 
     ```shell
-    pip install -r requirements.txt
+    pip install -r requirements-linux.txt
     ```
 
 1. Install driver of your choice. This can be done in any preferred or feasible way.
