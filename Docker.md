@@ -2,7 +2,19 @@ This page covers the usage of Video2X's Docker image.
 
 ## Prerequisites
 
-Only Nvidia GPUs are supported at this time. The host must have driver version 440, uniform with the driver version within Docker.
+Only Nvidia GPUs are supported at this time. The host must have driver version 440, uniform with which that is inside of the Docker container.
+
+The host must have package `nvidia-container-toolkit` installed. The variable `distribution` is simply our Linux distribution + version ID, such as `debian10`. If your distribution is not "supported" (e.g., Kali), you can change it manually.
+
+```shell
+# Add the package repositories
+distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
+curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add -
+curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | sudo tee /etc/apt/sources.list.d/nvidia-docker.list
+
+sudo apt-get update && sudo apt-get install -y nvidia-container-toolkit
+sudo systemctl restart docker
+```
 
 ## Pulling Docker Image
 
