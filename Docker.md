@@ -25,7 +25,7 @@ docker pull k4yt3x/video2x
 ## Creating and Running Docker Container
 
 ```shell
-docker run -it --gpus all -v $PWD:/host k4yt3x/video2x -c python3.py /video2x/src/video2x.py -c video2x_linux.yaml -d waifu2x_converter_cpp -i input.mp4 -o output.mp4
+docker run -it --gpus all -v /dev/dri:/dev/dri -v $PWD:/host k4yt3x/video2x -c python3.py /video2x/src/video2x.py -c video2x_linux.yaml -d waifu2x_converter_cpp -i input.mp4 -o output.mp4
 ```
 
 ## Appendix: Video2X Configuration File for Docker
