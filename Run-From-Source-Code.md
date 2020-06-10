@@ -44,7 +44,7 @@ Alternatively, you can also install the dependencies manually. Please refer to t
 You will also need to install python dependencies before start using video2x. Install simply by executing the following command.
 
 ```shell
-pip install -r requirements-windows.txt
+pip install -r requirements.txt
 ```
 
 #### Linux
@@ -53,7 +53,7 @@ pip install -r requirements-windows.txt
 1. Install required Python libraries.
 
     ```shell
-    pip install -r requirements-linux.txt
+    pip install -r requirements.txt
     ```
 
 1. Install driver of your choice. This can be done in any preferred or feasible way.
