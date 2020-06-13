@@ -16,14 +16,33 @@ sudo apt-get update && sudo apt-get install -y nvidia-container-toolkit nvidia-c
 sudo systemctl restart docker
 ```
 
-## Pulling Docker Image
+## Creating and Running Docker Container
+
+Below is an example of how you can use Video2X with Docker. This command upscales the video `sample_input.mp4` two times with Waifu2X NCNN Vulkan and outputs the upscaled video to `sample_output.mp4`. The Docker image will be pulled automatically during this process if it's not pulled already.
+
+```shell
+docker run --rm -it --gpus all -v /dev/dri:/dev/dri -v $PWD:/host k4yt3x/video2x -d waifu2x_ncnn_vulkan -r 2 -i sample_input.mp4 -o sample_output.mp4
+```
+
+In detail, each of the components of the command above does the following.
+
+```shell
+docker run --rm \ # run the Docker and delete it when finished
+       -it \ # run in interactive mode with a pseudo TTY
+       --gpus all \ # pass all host GPUs into Docker
+       -v /dev/dri:/dev/dri \ # mount host direct rendering infrastructure into Docker for hardware acceleration
+       -v $PWD:/host \ # mount host's current working directory into Docker's /host directory
+       k4yt3x/video2x \ # use image k4yt3x/video2x (pull if necessary)
+       -d waifu2x_ncnn_vulkan \ # use waifu2x-ncnn-vulkan for upscaling
+       -r 2 # upscaling ratio
+       -i sample_input.mp4 \ # specify input file path
+       -o sample_output.mp4 \ # specify output file path
+```
+
+## Manually Pulling Image
+
+In case you would like to pull the image manually or update the local image, you can pull the image from Docker Hub just like you would any other images.
 
 ```shell
 docker pull k4yt3x/video2x
-```
-
-## Creating and Running Docker Container
-
-```shell
-docker run -it --gpus all -v /dev/dri:/dev/dri -v $PWD:/host k4yt3x/video2x -c python3.py /video2x/src/video2x.py -c video2x_linux.yaml -d waifu2x_converter_cpp -i input.mp4 -o output.mp4
 ```
