@@ -12,7 +12,7 @@ Download: https://ffmpeg.org/download.html
   - **waifu2x-caffe** (designed for Nvidia CUDA/cuDNN)
   Download: https://github.com/lltcggie/waifu2x-caffe  releases
   - **waifu2x-converter-cpp**
-  Download: https://github.com/DeadSix27  waifu2x-converter-cpp/releases
+  Download: https://github.com/DeadSix27/waifu2x-converter-cpp  releases
   - **waifu2x-ncnn-vulkan**
   Download: https://github.com/nihui/waifu2x-ncnn-vulkan  releases
   - **Anime4KCPP**
