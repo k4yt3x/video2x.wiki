@@ -6,28 +6,36 @@ This page documents how to run Video2X from source code.
 The appropriate driver for your GPU (not SDK)
 - **Python 3.8**
 Download: https://www.python.org/downloads/windows/
-- **FFmpeg Windows Build**
-Download: https://ffmpeg.org/download.html
+- **FFmpeg**
+Latest FFmpeg Windows 64-bit build download: https://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-latest-win64-static.zip
 - **One of the supported drivers**
   - **waifu2x-caffe** (designed for Nvidia CUDA/cuDNN)
-  Download: https://github.com/lltcggie/waifu2x-caffe  releases
+  Download: https://github.com/lltcggie/waifu2x-caffe/releases/latest
   - **waifu2x-converter-cpp**
-  Download: https://github.com/DeadSix27/waifu2x-converter-cpp  releases
+  Download: https://github.com/DeadSix27/waifu2x-converter-cpp/releases/latest
   - **waifu2x-ncnn-vulkan**
-  Download: https://github.com/nihui/waifu2x-ncnn-vulkan  releases
+  Download: https://github.com/nihui/waifu2x-ncnn-vulkan/releases/latest
   - **Anime4KCPP**
-  Download: https://github.com/TianZerL/Anime4KCPP  releases
+  Download: https://github.com/TianZerL/Anime4KCPP/releases/latest
   - **srmd-ncnn-vulkan**
-  Download: https://github.com/nihui/srmd-ncnn-vulkan  releases
+  Download: https://github.com/nihui/srmd-ncnn-vulkan/releases/latest
+  - **realsr-ncnn-vulkan**
+  Download: https://github.com/nihui/realsr-ncnn-vulkan/releases/latest
 
-### Installing Dependencies
+### Cloning repository
 
 First, clone the video2x repository.
+
+It's highly recommended to checkout the latest release where the repository is in its last known good state.
+You might encounter bugs if you choose to stay on the newest commit.
 
 ```shell
 git clone https://github.com/k4yt3x/video2x.git
 cd video2x/src
+git checkout $VERSION # e.g., git checkout 4.6.1
 ```
+
+### Installing Dependencies
 
 #### Windows
 
