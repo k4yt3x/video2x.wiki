@@ -4,7 +4,7 @@ This page documents how to run Video2X from source code.
 
 - **GPU driver**
 The appropriate driver for your GPU (not SDK)
-- **Python 3.8**
+- **Python > 3.6**
 Download: https://www.python.org/downloads/windows/
 - **FFmpeg**
 Latest FFmpeg Windows 64-bit build download: https://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-latest-win64-static.zip
