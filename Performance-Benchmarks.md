@@ -15,6 +15,7 @@ Below you can see how good different system configurations perform while perform
 | 4.7.0           | Waifu2X Caffe - GPU   | 4.5         | 1918x1080         | R9-3950X   | RTX 2080 Ti             | SSD - 970 evo        | 694.41223s | 0.66 it/s | k4yt3x       |
 | 4.7.0           | Waifu2X Ncnn Vulkan   | 4.5         | 1918x1080         | R9-3950X   | RTX 2080 Ti             | SSD - 970 evo        | 514.65576s | 0.89 it/s | k4yt3x       |
 | 4.7.0           | Waifu2X Ncnn Vulkan   | 4.0         | 1704x960          | 2vCPU Xeon | Tesla P4 (Google Colab) | Google Colab Storage | 486.69529s | 0.94 it/s | Felixkruemel |
+| 4.7.0           | Waifu2X Ncnn Vulkan   | 4.0         | 1704x960          | 2vCPU Xeon | Tesla T4 (Google Colab) | Google Colab Storage | 350.1412s | 1.30 it/s | Felixkruemel |
 
 ## Upscaled Sample Video (1704x960) 4.54MB
 
