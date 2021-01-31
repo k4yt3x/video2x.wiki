@@ -30,6 +30,7 @@ A: waifu2x-caffe is based on CUDA and cuDNN. It will, therefore, only work on NV
 
 - Make sure that you have an NVIDIA GPU
 - Update your GPU driver (regular GeForce driver will do)
+- Make sure you have Microsoft Visual C++ Redistributables 2015 installed
 
 If Video2X still fails, then feel free to open an new issue.
 
