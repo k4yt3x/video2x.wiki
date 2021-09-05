@@ -34,7 +34,7 @@ docker run --rm \ # run the Docker and delete it when finished
        -v $PWD:/host \ # mount host's current working directory into Docker's /host directory
        k4yt3x/video2x:4.6.0 \ # use image k4yt3x/video2x version 4.6.0 (pull if necessary)
        -d waifu2x_ncnn_vulkan \ # use waifu2x-ncnn-vulkan for upscaling
-       -r 2 # upscaling ratio
+       -r 2 \ # upscaling ratio
        -i sample_input.mp4 \ # specify input file path
        -o sample_output.mp4 \ # specify output file path
 ```
