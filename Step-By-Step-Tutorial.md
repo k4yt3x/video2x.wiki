@@ -1,4 +1,4 @@
-<h1>WARNING: This article is considered obsolete. It may be updated in the future following the Video2X 5.0 release. For now, please use the [4.8.1 full release](https://github.com/k4yt3x/video2x/releases/tag/4.8.1).</h1>
+<h1>WARNING: This article is considered obsolete. It may be updated in the future following the Video2X 5.0 release. For now, please use the <a href="https://github.com/k4yt3x/video2x/releases/tag/4.8.1">4.8.1 full release</a>.</h1>
 
 ## Last Edit
 
