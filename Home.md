@@ -12,18 +12,18 @@ Welcome to the `Video2X` Wiki. Please use the navigation section to find what yo
 
 A [Discord server](https://discord.gg/Pwf6Ht) is also available. Please note that most developers are only on Telegram. If you join the Discord server, the developers might not be able to see your questions and help you. It is mostly for user-user interactions and those who do not want to use Telegram.
 
-## [Download Stable/Beta Builds](https://linkify.me/ARfkiQt) (Windows)
+## [Download Stable/Beta Builds](https://linkify.me/VXI8VDZ) (Windows)
 
 - **`Full`**: full package comes pre-configured with **all** dependencies like `FFmpeg` and `waifu2x-caffe`.
 - **`Light`**: ligt package comes with only Video2X binaries and a template configuration file. The user will either have to run the setup script or install and configure dependencies themselves.
 
 Go to the **[Quick Start](#quick-start)** section for usages.
 
-### [Download From Mirror](https://linkify.me/ARfkiQt)
+### [Download From Mirror](https://linkify.me/VXI8VDZ)
 
 In case you're unable to download the releases directly from GitHub, you can try downloading from the mirror site hosted by the author. Only releases will be updated in this directory, not nightly builds.
 
-## [Download Nightly Builds](https://linkify.me/ARfkiQt) (Windows)
+## [Download Nightly Builds](https://linkify.me/VXI8VDZ) (Windows)
 
 **You need to be logged into GitHub to be able to download GitHub Actions artifacts.**
 
