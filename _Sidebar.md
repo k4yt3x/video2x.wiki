@@ -4,7 +4,7 @@
   - [Step-By-Step Tutorial](Step-By-Step-Tutorial)
 - **Installation**
   - [Run From Source Code](https://github.com/K4YT3X/video2x/wiki/Run-From-Source-Code)
-  - [Docker](https://github.com/K4YT3X/video2x/wiki/Docker)
+  - [Container](https://github.com/K4YT3X/video2x/wiki/Container)
 - **Detailed Usages**
   - [Drivers](Drivers)
   - [Basic Configuration (`video2x.json`)](https://github.com/K4YT3X/video2x/wiki/Basic-Configuration)

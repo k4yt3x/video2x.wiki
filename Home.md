@@ -6,8 +6,6 @@
 
 Welcome to the `Video2X` Wiki. Please use the navigation section to find what you need. If what you're looking for is not present, or if you want to improve the wiki, open a new issue and we'll have that resolved. All items with a link are pages that have already been created. All items without a link are pages scheduled to be created in the future.
 
-
-
 ### Official Discussion Group (Telegram): https://t.me/video2x
 
 A [Discord server](https://discord.gg/Pwf6Ht) is also available. Please note that most developers are only on Telegram. If you join the Discord server, the developers might not be able to see your questions and help you. It is mostly for user-user interactions and those who do not want to use Telegram.
@@ -34,25 +32,31 @@ To download the latest nightly build, go to the [GitHub Actions](https://github.
 ## Video2X Wiki Navigation
 
 - ### Quick Start
+
   - [Get started with video2x](https://github.com/K4YT3X/video2x#quick-start)
   - [Step-By-Step Tutorial](https://github.com/K4YT3X/video2x/wiki/Step-By-Step-Tutorial)
 
 - ### Installation
+
   - [Run From Source Code](https://github.com/K4YT3X/video2x/wiki/Run-From-Source-Code)
-  - [Docker](https://github.com/K4YT3X/video2x/wiki/Docker)
+  - [Container](https://github.com/K4YT3X/video2x/wiki/Container)
 
 - ### Detailed Usages
+
   - [Drivers](https://github.com/K4YT3X/video2x/wiki/Drivers)
   - [Basic Configuration (`video2x.json`)](https://github.com/K4YT3X/video2x/wiki/Basic-Configuration)
 
 - ### Advanced Users
+
   - [Advanced Configuration](https://github.com/K4YT3X/video2x/wiki/Advanced-Configuration)
 
 - ### Developers
+
   - Project Structure
   - Configuration File Structure
 
 - ### Reference Results
+
   - [Performance Benchmarks](https://github.com/K4YT3X/video2x/wiki/Performance-Benchmarks)
 
 - ### [Q&A](Q&A)
