@@ -1,21 +1,14 @@
 - [Home](Home)
-- **Quick Start**
-  - [Get started with video2x](https://github.com/K4YT3X/video2x#quick-start)
-  - [Step-By-Step Tutorial](Step-By-Step-Tutorial)
-- **Installation**
-  - [Run From Source Code](https://github.com/K4YT3X/video2x/wiki/Run-From-Source-Code)
+- **Basic Usages**
+  - [GUI](GUI)
+  - [CLI](CLI)
   - [Container](https://github.com/K4YT3X/video2x/wiki/Container)
-- **Detailed Usages**
-  - [Drivers](Drivers)
-  - [Basic Configuration (`video2x.json`)](https://github.com/K4YT3X/video2x/wiki/Basic-Configuration)
-- **Advanced Users**
-  - [Advanced Configuration](Advanced-Configuration)
-  - [Using video2x on Linux without root access](https://github.com/k4yt3x/video2x/wiki/Using-video2x-on-Linux-without-root-access)
+  - [Colab (embedded instructions)](https://colab.research.google.com/drive/1gWEwcA9y57EsxwOjmLNmNMXPsafw0kGo)
+  - [Algorithms](Algorithms)
 - **Developers**
-  - Project Structure
-  - Configuration File Structure
+  - API (TODO)
 - **Reference Results**
   - [Performance Benchmarks](https://github.com/K4YT3X/video2x/wiki/Performance-Benchmarks)
 - [Q&A](Q&A)
 - Other
-  - [History](https://github.com/k4yt3x/video2x/wiki/History)
+  - [The History of Video2X](https://github.com/k4yt3x/video2x/wiki/History)
