@@ -6,7 +6,7 @@
   - [Colab (embedded instructions)](https://colab.research.google.com/drive/1gWEwcA9y57EsxwOjmLNmNMXPsafw0kGo)
   - [Algorithms](Algorithms)
 - **Developers**
-  - API (TODO)
+  - [Library](Library)
 - **Reference Results**
   - [Performance Benchmarks](https://github.com/K4YT3X/video2x/wiki/Performance-Benchmarks)
 - [Q&A](Q&A)
