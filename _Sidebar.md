@@ -1,3 +1,5 @@
+# Table of Contents
+
 - [Home](Home)
 - **Basic Usages**
   - [GUI](GUI)
