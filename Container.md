@@ -11,7 +11,7 @@ This page covers the usage of Video2X's container image.
 You can use the following command to upscale a video to 720p with waifu2x.
 
 ```shell
-docker run -it --rm --gpus all -v /dev/dri:/dev/dri -v $PWD:/host ghcr.io/k4yt3x/video2x:5.0.0-beta2-cuda -i input.mp4 -o output.mp4 -p3 upscale -h 720 -a waifu2x -n3
+docker run -it --rm --gpus all -v /dev/dri:/dev/dri -v $PWD:/host ghcr.io/k4yt3x/video2x:5.0.0-beta4-cuda -i input.mp4 -o output.mp4 -p3 upscale -h 720 -a waifu2x -n3
 ```
 
 Here's a more detailed explanation of the arguments:
