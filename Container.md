@@ -12,25 +12,23 @@ This section documents how to upscale a video to 720p with waifu2x. Replace `$TA
 
 ### AMD GPUs
 
+Make sure your host has the proper GPU and Vulkan libraries and drivers, then use the following command to launch the container:
+
 ```shell
 docker run -it --rm --device=/dev/dri -v $PWD:/host ghcr.io/k4yt3x/video2x:$TAG -i input.mp4 -o output.mp4 -p3 upscale -h 720 -a waifu2x -n3
 ```
 
-Here's a more detailed explanation of the arguments:
-
 ### NVIDIA GPUs
 
-Install `nvidia-docker2`:
+In addition to installing the proper drivers on your host, `nvidia-docker2` (NVIDIA Container Toolkit) must also be installed on the host to use NVIDIA GPUs in containers. Below are how to install it for some of the popular Linux distributions:
 
-```shell
-# Debian/Ubuntu
-sudo apt-get install nvidia-docker2
+- Debian/Ubuntu
+  - Follow the [official guide](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#setting-up-nvidia-container-toolkit) to install `nvidia-docker2`
+- Arch/Manjaro
+  - Install `nvidia-docker` from the AUR
+  - `yay -S nvidia-docker`
 
-# Arch/Manjaro
-yay -S nvidia-docker
-```
-
-Run the container:
+Once all the prerequisites are installed, you can launch the container:
 
 ```shell
 docker run -it --rm -v $PWD:/host ghcr.io/k4yt3x/video2x:$TAG -i input.mp4 -o output.mp4 -p3 upscale -h 720 -a waifu2x -n3
