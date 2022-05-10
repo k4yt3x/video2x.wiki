@@ -126,6 +126,7 @@ Below is an example Dockerfile, note the variables `NVIDIA_DRIVER_MAJOR_VERSION=
 # Creator: K4YT3X
 # Date Created: February 3, 2022
 # Last Modified: March 28, 2022
+# Patched by plambeto: April 10, 2022
 
 # stage 1: build the python components into wheels
 FROM docker.io/nvidia/vulkan:1.2.133-450 AS builder
