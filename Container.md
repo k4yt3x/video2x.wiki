@@ -51,21 +51,25 @@ docker run -it --rm \               # remove the container when done
 
 More detailed information will be added later.
 
-### Troubleshooting issues with nvidia gpus with old drivers in the host operating system
+### NVIDIA GPUs With Old Drivers
+
+> By @plambe, May 11, 2022.
 
 The following is an example with nvidia driver version 460.91.03. Improvise based on what's on your system.
 
 First find the exact driver version on your host OS by using `nvidia-smi`:
 
-```
+```console
 [..]
 +-----------------------------------------------------------------------------+
 | NVIDIA-SMI 460.91.03    Driver Version: 460.91.03    CUDA Version: 11.2     |
 |-------------------------------+----------------------+----------------------+
 [..]
 ```
+
 In the example above, it's `460.91.03`. Then the exact name of the package within the container OS is needed. To get that, the following command can be used:
-```
+
+```shell
 docker build - -t temporary_container_to_get_apt_list << EOF
 FROM docker.io/nvidia/vulkan:1.2.133-450 AS builder
 ENV DEBIAN_FRONTEND=noninteractive
@@ -74,11 +78,12 @@ RUN rm /etc/apt/sources.list.d/cuda.list && apt-key del 7fa2af80 && apt-get upda
 EOF
 docker image rm temporary_container_to_get_apt_list:latest
 ```
+
 In short, the above creates a similar docker image, which is based on the same image as video2x's image, specifically `docker.io/nvidia/vulkan:1.2.133-450`, applies some patches, gets some data and deletes this image as it's no longer necessary. Here's the relevant part of the output of the above command:
 
-```
+```console
 [..]
-Sorting...                                                                                                                                    
+Sorting...
 Full Text Search...
 nvidia-driver-460/unknown 460.106.00-0ubuntu1 amd64
   NVIDIA driver metapackage
@@ -96,9 +101,9 @@ xserver-xorg-video-nvidia-460/unknown 460.106.00-0ubuntu1 amd64
   NVIDIA binary Xorg driver
 
 
-WARNING: apt does not have a stable CLI interface. Use with caution in scripts.                                                               
-                                                                                                                                              
-nvidia-driver-460:                                                                                                                            
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+nvidia-driver-460:
   Installed: (none)
   Candidate: 460.106.00-0ubuntu1
   Version table:
@@ -117,11 +122,12 @@ nvidia-driver-460:
         600 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64  Packages
 [..]
 ```
-By default 460.106.00-0ubuntu1 would be installed, however we need specifically 460.91.03. A lot of packages within the container need to be downgraded to achieve this. 
+
+By default 460.106.00-0ubuntu1 would be installed, however we need specifically 460.91.03. A lot of packages within the container need to be downgraded to achieve this.
 
 Below is an example Dockerfile, note the variables `NVIDIA_DRIVER_MAJOR_VERSION=460` and `NVIDIA_DRIVER_VERSION=460.91.03`, you can probably change them to suite your needs based on the information you just gathered:
 
-```
+```dockerfile
 # Name: Video1X Dockerfile
 # Creator: K4YT3X
 # Date Created: February 3, 2022
