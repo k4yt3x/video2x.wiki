@@ -51,9 +51,7 @@ docker run -it --rm \               # remove the container when done
 
 More detailed information will be added later.
 
-### NVIDIA GPUs With Old Drivers
-
-> By @plambe, May 11, 2022.
+### NVIDIA GPUs With Old Drivers (Credit: [@plambe](https://github.com/plambe))
 
 The following is an example with nvidia driver version 460.91.03. Improvise based on what's on your system.
 
