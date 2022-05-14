@@ -10,7 +10,7 @@ The following tables shows the recommended use cases for all supported algorithm
 | --------- | ------------------------------------------------------------------- | ------------------- | --------------------------------------------------- |
 | waifu2x   | [waifu2x-ncnn-vulkan](https://github.com/nihui/waifu2x-ncnn-vulkan) | anime-styled arts   |                                                     |
 | Anime4K   | N/A                                                                 | anime-styled arts   | much faster than waifu2x, but with lower quality    |
-| SRMD      | [srmd-ncnn-vulkan](https://github.com/nihui/srmd-ncnn-vulkan)       | real-life arts      | faster than SRMD, but with lower quality            |
+| SRMD      | [srmd-ncnn-vulkan](https://github.com/nihui/srmd-ncnn-vulkan)       | real-life arts      | faster than RealSR, but with lower quality            |
 | RealSR    | [realsr-ncnn-vulkan](https://github.com/nihui/realsr-ncnn-vulkan)   | real-life arts      | very slow, but very impressive for real-life videos |
 | RealCugan    | unknown   | unknown      | |
 
