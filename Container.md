@@ -25,13 +25,13 @@ In addition to installing the proper drivers on your host, `nvidia-docker2` (NVI
 - Debian/Ubuntu
   - Follow the [official guide](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#setting-up-nvidia-container-toolkit) to install `nvidia-docker2`
 - Arch/Manjaro
-  - Install `nvidia-docker` from the AUR
-  - `yay -S nvidia-docker`
+  - Install `nvidia-container-toolkit` from the AUR
+  - `yay -S nvidia-container-toolkit`
 
 Once all the prerequisites are installed, you can launch the container:
 
 ```shell
-docker run -it --rm -v $PWD:/host ghcr.io/k4yt3x/video2x:$TAG -i input.mp4 -o output.mp4 -p3 upscale -h 720 -a waifu2x -n3
+docker run --gpus all -it --rm -v $PWD:/host ghcr.io/k4yt3x/video2x:$TAG -i input.mp4 -o output.mp4 -p3 upscale -h 720 -a waifu2x -n3
 ```
 
 ### Command Breakdown
