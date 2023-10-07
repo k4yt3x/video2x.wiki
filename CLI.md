@@ -2,7 +2,7 @@ This page covers the basics of using Video2X's command line interface.
 
 ## Basic Upscale Example
 
-You can use the following command to upscale a video to 720p with waifu2x.
+You can use the following command to upscale a video to 1080p with waifu2x.
 
 ```shell
 python -m video2x -i input.mp4 -o output.mp4 -p3 upscale -h 720 -a waifu2x -n3
