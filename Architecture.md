@@ -1,6 +1,6 @@
 This page covers the basic working principals of Video2X and its historical architectures.
 
-## Video2X <5.0.0 (Legacy)
+## Video2X <=4.0.0 (Legacy)
 
 Below is the earliest architecture of Video2X. It extracts all of the frames from the video using FFmpeg, processes all frames, and stores them into a folder before running FFmpeg again to convert all of the frames back into a video. The drawbacks of this approach are apparent:
 
