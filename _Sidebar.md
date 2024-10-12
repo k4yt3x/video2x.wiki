@@ -1,13 +1,14 @@
 # Table of Contents
 
 - [Home](Home)
-- **Basic Usages**
-  - [GUI](GUI)
-  - [CLI](CLI)
+- **Usages**
+  - [Desktop (GUI)](GUI)
+  - [Command Line (CLI)](CLI)
   - [Container](https://github.com/K4YT3X/video2x/wiki/Container)
-  - [Colab (embedded instructions)](https://colab.research.google.com/drive/1gWEwcA9y57EsxwOjmLNmNMXPsafw0kGo)
+  - [Colab](https://colab.research.google.com/drive/1gWEwcA9y57EsxwOjmLNmNMXPsafw0kGo)
   - [Algorithms](Algorithms)
 - **Developers**
+  - [Architecture](Architecture)
   - [Library](Library)
 - **Reference Results**
   - [Performance Benchmarks](https://github.com/K4YT3X/video2x/wiki/Performance-Benchmarks)
