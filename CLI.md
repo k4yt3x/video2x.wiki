@@ -2,36 +2,16 @@ This page covers the basics of using Video2X's command line interface.
 
 ## Basic Upscale Example
 
-You can use the following command to upscale a video to 1080p with waifu2x.
+You can use the following command to upscale a video by 4x with RealESRGAN:
 
 ```shell
-python -m video2x -i input.mp4 -o output.mp4 -p3 upscale -h 720 -a waifu2x -n3
+video2x -i data/input.mp4 -o data/output.mp4 -f realesrgan -r 4 -m realesr-animevideov3
 ```
 
-Here's a more detailed explanation of the arguments:
+You can use the following command to upscale a video to  with libplacebo+Anime4Kv4:
 
 ```shell
-python -m video2x \               # execute the video2x module
-    -i input.mp4 -o output.mp4 \  # input and output file path
-    upscale \                     # set mode to upscale
-    -h 1080 \                     # set output height to 720px (aspect ratio is preserved)
-    -a waifu2x \                  # use waifu2x to upscale
-    -n3                           # set noise level to 3
+video2x -i data/input.mp4 -o data/output.mp4 -f libplacebo -w 3840 -h 2160 -s anime4k-mode-a
 ```
 
-## Basic Frame Interpolation Example
-
-You can use the following command to 2x the frame rate of a video with RIFE.
-
-```shell
-python -m video2x -i input.mp4 -o output.mp4 -p3 interpolate -a rife
-```
-
-Here's a more detailed explanation of the arguments:
-
-```shell
-python -m video2x \               # execute the video2x module
-    -i input.mp4 -o output.mp4 \  # input and output file path
-    interpolate \                 # set mode to interpolate
-    -a rife                       # use RIFE to upscale
-```
+For help with more options available, run Video2X with the `--help` argument.
