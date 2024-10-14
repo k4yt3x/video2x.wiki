@@ -8,14 +8,14 @@ This page covers the usage of Video2X's container image.
 
 ## Upscaling a Video
 
-This section documents how to upscale a video to 720p with waifu2x. Replace `$TAG` with the latest tag, which can be found [here](https://github.com/k4yt3x/video2x/pkgs/container/video2x) (e.g., 5.0.0).
+This section documents how to upscale a video to 720p with waifu2x. Replace `$TAG` with the latest tag, which can be found [here](https://github.com/k4yt3x/video2x/pkgs/container/video2x) (e.g., 6.0.0-beta.3).
 
 ### AMD GPUs
 
 Make sure your host has the proper GPU and Vulkan libraries and drivers, then use the following command to launch the container:
 
 ```shell
-docker run -it --rm --device=/dev/dri -v $PWD:/host ghcr.io/k4yt3x/video2x:$TAG -i input.mp4 -o output.mp4 -p3 upscale -h 720 -a waifu2x -n3
+docker run --gpus all -it --rm -v $PWD/data:/host ghcr.io/k4yt3x/video2x:$TAG -i standard-test.mp4 -o output.mp4 -f realesrgan -r 4 -m realesr-animevideov3
 ```
 
 ### NVIDIA GPUs
@@ -31,19 +31,19 @@ In addition to installing the proper drivers on your host, `nvidia-docker2` (NVI
 Once all the prerequisites are installed, you can launch the container:
 
 ```shell
-docker run --gpus all -it --rm -v $PWD:/host ghcr.io/k4yt3x/video2x:$TAG -i input.mp4 -o output.mp4 -p3 upscale -h 720 -a waifu2x -n3
+docker run --gpus all -it --rm -v $PWD:/host ghcr.io/k4yt3x/video2x:$TAG -i standard-test.mp4 -o output.mp4 -f realesrgan -r 4 -m realesr-animevideov3
 ```
 
 Depending on the version of your nvidia-docker and some other mysterious factors, you can also try setting `no-cgroups = true` in `/etc/nvidia-container-runtime/config.toml` and adding the NVIDIA devices into the container:
 
 ```shell
-docker run --gpus all --device=/dev/nvidia0 --device=/dev/nvidiactl --runtime nvidia -it --rm -v $PWD:/host ghcr.io/k4yt3x/video2x:$TAG -i input.mp4 -o output.mp4 -p3 upscale -h 720 -a waifu2x -n3
+docker run --gpus all --device=/dev/nvidia0 --device=/dev/nvidiactl --runtime nvidia -it --rm -v $PWD:/host ghcr.io/k4yt3x/video2x:$TAG -i standard-test.mp4 -o output.mp4 -f realesrgan -r 4 -m realesr-animevideov3
 ```
 
 If you are still getting a `vkEnumeratePhysicalDevices failed -3` error at this point, try adding the `--privileged` flag to give the container the same level of permissions as the host:
 
 ```shell
-docker run --gpus all --privileged -it --rm -v $PWD:/host ghcr.io/k4yt3x/video2x:$TAG -i input.mp4 -o output.mp4 -p3 upscale -h 720 -a waifu2x -n3
+docker run --gpus all --privileged -it --rm -v $PWD:/host ghcr.io/k4yt3x/video2x:$TAG -i standard-test.mp4 -o output.mp4 -f realesrgan -r 4 -m realesr-animevideov3
 ```
 
 ### Command Breakdown
@@ -53,15 +53,19 @@ docker run -it --rm \               # remove the container when done
     --device=/dev/dri \             # mount and enable the GPU (AMD only)
     -v $PWD:/host \                 # bind the current directory as the container's /host
     ghcr.io/k4yt3x/video2x:$TAG \   # the container image's URL and tag (e.g., 5.0.0-cuda)
-    -i input.mp4 -o output.mp4 \    # input and output file path
-    -p3 \                           # launch 3 processes
-    upscale \                       # set mode to upscale (the other is interpolate)
-    -h 720 \                        # set output height to 720px (aspect ratio is preserved)
-    -a waifu2x \                    # use waifu2x to upscale
-    -n3                             # set noise level to 3
+    -i standard-test.mp4 \          # input file name
+    -o output.mp4 \                 # output file name
+    -f realesrgan \                 # filter to use
+    -r 4 \                          # scaling ratio
+    -m realesr-animevideov3         # model to use
 ```
 
 More detailed information will be added later.
+
+---
+
+> [!NOTE]
+> Information below are outdated.
 
 ### NVIDIA GPUs With Old Drivers (Credit: [@plambe](https://github.com/plambe))
 
