@@ -46,6 +46,14 @@ If you are still getting a `vkEnumeratePhysicalDevices failed -3` error at this 
 docker run --gpus all --privileged -it --rm -v $PWD:/host ghcr.io/k4yt3x/video2x:$TAG -i standard-test.mp4 -o output.mp4 -f realesrgan -r 4 -m realesr-animevideov3
 ```
 
+### Intel GPUs
+
+Similar to NVIDIA, you can add `--gpus all` or `--device /dev/dri` to pass the GPU into the container. Adding `--privileged` might help with the performance (thanks @NukeninDark).
+
+```shell
+docker run --gpus all --privileged -it --rm -v $PWD:/host ghcr.io/k4yt3x/video2x:$TAG -i standard-test.mp4 -o output.mp4 -f realesrgan -r 4 -m realesr-animevideov3
+```
+
 ### Command Breakdown
 
 ```shell
