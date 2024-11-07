@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> The information on this page is outdated.
+
 This page covers the comparisons between the different algorithms supported in Video2X.
 
 ## Quick Reference
