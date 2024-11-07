@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> The information on this page is outdated.
+
 This page covers the basics of using Video2X's command line interface.
 
 The easiest way to run Video2X is to use the full build. Download the latest GUI release from [here](https://github.com/k4yt3x/video2x/releases/tag/4.8.1). Extract the full release ZIP file and you'll get these files:
