@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> The information on this page is outdated.
+
 Below you can see how good different system configurations perform while performing the same upscaling test on the same video. Counted will be the end-performance in the GUI/CLI, not the FPS during the upscaling since this doesn't reflect real life performance.
 
 ## [Standard Sample Video (240P) 4.54MB](https://files.k4yt3x.com/Resources/Videos/sample_input.mp4)
