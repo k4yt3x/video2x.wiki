@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> The information on this page is outdated.
+
 This page covers how to use Video2X as a Python library.
 
 ## Examples
